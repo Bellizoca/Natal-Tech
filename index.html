@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Back Friday</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      #canvas-neve {
+            position: fixed; /* Fixa na tela para cobrir tudo */
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none; /* IMPORTANTE: Permite clicar nos botões "atrás" da neve */
+            z-index: 9999; /* Garante que fique por cima de tudo */
+        }
+    </style>
+  </head>
+  <body>
+    
+  <canvas id="particles-canvas"></canvas>
+    <main>
+      <section class="hero-section">
+        <div class="hero-content">
+          
+        <h1 class="main-title" id="main-title">NATAL</h1>
+          <p class="subtitle" id="subtitle">Descontos de até 70%</p>
+          <div class="countdown-container">
+            <div class="countdown-item">
+              <span class="countdown-number" id="days">00</span>
+              <span class="countdown-label">Dias</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-number" id="hours">00</span>
+              <span class="countdown-label">Horas</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-number" id="minutes">00</span>
+              <span class="countdown-label">Minutos</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-number" id="seconds">00</span>
+              <span class="countdown-label">Segundos</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="products-section">
+        <!-- Título e grade de produtos. O JS insere cartões de produto aqui. -->
+        <h2 class="products-title">Ofertas Imperdíveis</h2>
+        <div class="products-grid"></div>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script>
+    window.__SUPABASE = window.__SUPABASE || {
+        url: window.SUPABASE_URL || 'https://lxnoisixlzryjkzsjlxs.supabase.co',
+        anonKey: window.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx4bm9pc2l4bHpyeWprenNqbHhzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjE2MjM0ODcsImV4cCI6MjA3NzE5OTQ4N30.Gt6JVsfO82R1z6Gnv4Up7wq5OoTenkVlGFd60JqwDlo'
+      };
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
